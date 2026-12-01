@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Custom Fields Anywhere
  * Description: Wrapper around Elementor Templates to enable display of custom fields (e.g., Pods).
- * Version:     1.0.0
+ * Version:     1.0.1
  * Author:      Fragrance99
  * Author URI:  https://github.com/fragrance99
  * Text Domain: custom-fields-anywhere
