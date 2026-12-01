@@ -9,7 +9,7 @@
  * License:     GPL v3.0
  * License URI: https://www.gnu.org/licenses/gpl-3.0.html
  *
- * Requires Plugins: elementor, elementor-pro
+ * Requires Plugins: elementor
  * Elementor tested up to: 3.25.0
  * Elementor Pro tested up to: 3.25.0
  *
